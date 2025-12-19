@@ -1,0 +1,11 @@
+.preloader {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5em;
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  color: #fff;
+  border-radius: 8px;
+}
